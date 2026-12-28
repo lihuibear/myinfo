@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" translate="no" class="notranslate" spellcheck="false">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111c">
+  <title>知匣 · 我的档案</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/profile.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <link rel="stylesheet" href="/network.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <aside id="rail"></aside>
+    <button class="veil" aria-label="关闭菜单" data-action="menu"></button>
+    <div class="workspace">
+      <header class="topbar" id="topbar"></header>
+      <main id="main" class="page" tabindex="-1" aria-busy="true">
+        <div class="state-card"><h1>正在打开知匣</h1><p>正在读取本机资料库。</p></div>
+      </main>
+    </div>
+  </div>
+  <dialog id="record-dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="search-dialog" aria-labelledby="search-title" closedby="any"></dialog>
+  <dialog id="discard-dialog" aria-labelledby="discard-title" aria-describedby="discard-copy">
+    <form method="dialog">
+      <header class="dialog-header"><h2 id="discard-title">放弃未保存的修改？</h2></header>
+      <div class="dialog-body" id="discard-copy">退出后，本次修改会丢失。</div>
+      <footer class="dialog-footer">
+        <button class="button secondary" autofocus value="stay">继续编辑</button>
+        <button class="button danger" value="discard">放弃修改</button>
+      </footer>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>

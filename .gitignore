@@ -1,0 +1,24 @@
+node_modules/
+
+# Local vaults, per-record files, settings, and JSON exports.
+*.json
+!/package.json
+!/package-lock.json
+vault/
+vault-*/
+backups/
+exports/
+*.sqlite
+*.sqlite-*
+.zhixia-*.tmp
+zhixia*.md
+知匣*.md
+
+# Local configuration, credentials, and logs.
+.env
+.env.*
+*.pem
+*.key
+*.log
+.vscode/
+.idea/
